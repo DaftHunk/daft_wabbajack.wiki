@@ -22,7 +22,7 @@ I would also avoid Steam mods as you don't have control on their updates
 - **BK?/ReinforcementSystem?** sometime during battle, FPS drops randomly to 15 for a bit of time then get back to normal
 
 # Current modlist (Order matter!) :
-* **Bannerlord.Harmony: v2.3.3.207
+* Bannerlord.Harmony: v2.3.3.207
 * Bannerlord.ButterLib: v2.9.10.0
 * Bannerlord.UIExtenderEx: v2.12.0.0
 * Bannerlord.MBOptionScreen: v5.10.1.0
@@ -31,10 +31,10 @@ I would also avoid Steam mods as you don't have control on their updates
 * Sandbox: v1.2.12.0
 * CustomBattle: v1.2.12.0
 * BirthAndDeath: v1.2.12.0
-* StoryMode: v1.2.12.0**
-* **MyLittleWarband: v1.2.7.0** -> Version found in Eagle Rising Discord : 
-* https://discord.com/channels/715468512897925131/942301776978280468/1339391143766659093
-* **AchievementUnblocker: v1.0.4.0
+* StoryMode: v1.2.12.0
+* MyLittleWarband: v1.2.7.0 -> Version found in Eagle Rising Discord : 
+https://discord.com/channels/715468512897925131/942301776978280468/1339391143766659093
+* AchievementUnblocker: v1.0.4.0
 * IDontCare: v2.8.1.0
 * UsefulSkips: v1.1.1.0
 * BetterCore: v24.12.30.1
@@ -76,13 +76,13 @@ I would also avoid Steam mods as you don't have control on their updates
 * NoRelation: v1.1.0.0
 * RandomEvents: v1.2.12.0
 * Horses: v1.0.4.3
-* LifeInCalradia_Housing: v0.6.5.2** -> Version found in their Discord :
-* https://discord.com/channels/945754299663777852/1274633214027104328/1330543569202712636
-* **Castles restored: v1.1.0.1
-* Aragas.CastleTownWithHorse: v1.0.9.0**
-* **ServeAsSoldier: v1.2.12.1 **-> Version found in Eagle Rising Discord :
-* https://discord.com/channels/715468512897925131/942301776978280468/1348049883487272960
-* **Fourberie: v1.2.12.0
+* LifeInCalradia_Housing: v0.6.5.2 -> Version found in their Discord :
+https://discord.com/channels/945754299663777852/1274633214027104328/1330543569202712636
+* Castles restored: v1.1.0.1
+* Aragas.CastleTownWithHorse: v1.0.9.0
+* ServeAsSoldier: v1.2.12.1 **-> Version found in Eagle Rising Discord :
+https://discord.com/channels/715468512897925131/942301776978280468/1348049883487272960
+* Fourberie: v1.2.12.0
 * HideoutPlus: v1.2.4.0
 * KillBanditsRaiseRelations: v2.1.3.0
 * BanditBlackHole: v1.0.5.0
@@ -115,7 +115,7 @@ I would also avoid Steam mods as you don't have control on their updates
 * DefendYourself: v1.3.5.0
 * PracticalHolsters: v1.2.7.0
 * SaveCleaner: v1.1.2.2
-* SaveCleanerAddons.BannerKings: v1.0.0.0**
+* SaveCleanerAddons.BannerKings: v1.0.0.0
 
 # Modlist to import
 https://tinyurl.com/2k6yxnzf
