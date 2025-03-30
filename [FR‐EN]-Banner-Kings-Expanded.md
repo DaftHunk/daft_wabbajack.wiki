@@ -154,7 +154,10 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Then install and ensure working vanilla game
 
 # Installation
-- Install the modlist with **Wabbajack**
+- Download and install **Wabbajack** https://www.wabbajack.org/
+- Click on **Browse lists**
+- Check **Non-featured** and select **Mount & Blade II: Bannelord** in the dropdown menu
+- Click on [FR‐EN] Banner Kings Expanded and on **Download & Install**
 - When it's done open the folder and run **ModOrganizer.exe**
 - You can create a shortcut with the top left button to launch the game easily
 - Run the game with **Bannerlord.BLSE.LauncherEx**
