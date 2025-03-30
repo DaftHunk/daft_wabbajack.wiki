@@ -175,7 +175,7 @@ https://tinyurl.com/3tdnsk4w
 # Recommended options
 - **Motion Blur** and **DOF** : bad for performance
 - **Battle size** : 800 max, as 1000 can lead to crash with OSA armors
-- **Allied troop banners opacity** : 0.00, really more immersive, you now need to really look troops uniforms
+- **Allied troop banners opacity** : 0.00
 - **Ragdolls number** : 10 -> performance improvement
 - **Corpse number** : very high (250) max
 - **Shader Quality** : Medium
