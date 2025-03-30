@@ -9,8 +9,6 @@ This list was meant for French initially, but works without problem for English 
 # Before starting, ensure the following
 - Ensure full clean uninstallation
 - Then install and ensure working vanilla game
-- Then install and ensure working BKCE modding
-- Only then test new things
 I would also avoid Steam mods as you don't have control on their updates
 
 # Current tests
