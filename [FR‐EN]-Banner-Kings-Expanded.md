@@ -18,7 +18,8 @@ This list was meant for French initially, but works without problem for English 
 - When it's done open the folder and run **ModOrganizer.exe**
 - You can create a shortcut with the top left button to launch the game easily
 - Run the game with **Bannerlord.BLSE.LauncherEx**
-- In the Launcher go to **Mods** and import the load order : 
+- In the Launcher go to **Mods** and import the load order :
+
 https://tinyurl.com/2k6yxnzf
 
 # Configs to import in MCM
