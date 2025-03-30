@@ -4,6 +4,17 @@ If you need any help or info, please use the dedicated topic in the Banner Kings
 
 This list was meant for French initially, but works without problem for English version.
 
+# Description (FR, translation will come soon)
+## Ajout de contenu provenant de Crusader King
+Diplomatie avancée avec de nombreuses options
+Refonte de la guerre avec le système de Casus Belli et possibilité d'alliances militaires
+Système de cour : placer des nobles à votre cour pour gagner des bonus, organiser des festins, des tournois, tenez audience en vous asseyant sur votre trône et bien plus
+Education : trouvez et lisez des livres pendant les attentes pour gagner des points de compétence (si vous savez lire !), éduquez vos enfants etc
+Innovation : certaines technologies doivent être recherchée à l'échelle de votre culture, certaines cultures vont donc évoluer différemment au cours de la partie
+La phase de gestion de royaume devient enfin intéressante !
+https://i.imgur.com/M7bC02M.png 
+
+
 # Before starting, ensure a full clean uninstallation of the game :
 - Unsubscribe of all Bannerlord's Steam mods
 - Uninstall the game
@@ -44,102 +55,6 @@ https://tinyurl.com/3tdnsk4w
 - **BKCE** some troops needs to have another armors to fully remove OTA. Some troops don't also have the right types. New companions don't have dialogs yet
 - **PocColor** shield doesn't shows flag in trade menu
 - **ReinforcementSystem** during battle, FPS drops to 15 when reinforcements are coming
-
-# Current modlist (Order matter!) :
-> * Bannerlord.Harmony: v2.3.3.207
-> * Bannerlord.ButterLib: v2.9.10.0
-> * Bannerlord.UIExtenderEx: v2.12.0.0
-> * Bannerlord.MBOptionScreen: v5.10.1.0
-> * Native: v1.2.12.0
-> * SandBoxCore: v1.2.12.0
-> * Sandbox: v1.2.12.0
-> * CustomBattle: v1.2.12.0
-> * BirthAndDeath: v1.2.12.0
-> * StoryMode: v1.2.12.0
-> * MyLittleWarband: v1.2.7.0 -> Version found in Eagle Rising Discord : 
-> https://discord.com/channels/715468512897925131/942301776978280468/1339391143766659093
-> * AchievementUnblocker: v1.0.4.0
-> * IDontCare: v2.8.1.0
-> * UsefulSkips: v1.1.1.0
-> * BetterCore: v24.12.30.1
-> * RBM: v3.8.9.0
-> * OpenSourceArmory: v1.18.0.0
-> * OpenSourceArmoryRBM: v1.18.0.0
-> * OpenSourceSaddlery: v1.8.0.0
-> * OpenSourceSaddleryRBM: v1.8.0.0
-> * OpenSourceWeaponry: v1.8.0.0
-> * OpenSourceWeaponryRBM: v1.8.0.0
-> * Ancient Civilization: e1.5.2.0
-> * AncientCivilization_FullFix-RBM: v1.0.0.0
-> * EOE_Armoury: v1.0.3.0
-> * EoE_Armoury_RBM_Patch: v3.5.0.0
-> * HistoricalBannerIcons: v1.2.8.0
-> * SpearPreference: v1.0.2.0
-> * BreakablePolearms: v1.2.8.0
-> * BetterPikes: v1.4.6.0
-> * PocColor: v1.1.7.0
-> * BannerKings: v1.4.0.2
-> * BannerKings.CulturesExpanded: v1.1.0.0
-> * BKCE.BetterPikes.Patch: v0.0.2.0
-> * BKCE.Breakable.Polearms.Patch: v0.0.2.0
-> * LeohBKFix: v1.2.12.0
-> * Snorri_Interiors_Extended_BKCE: v1.1.0.1
-> * BannerlordExpanded.CompanionExpanded: v1.2.12.2
-> * ComplexCharacters: v1.0.5.0
-> * BetterAttributes: v24.12.30.2
-> * BannerlordExpanded.SettlementInteractions: v1.2.12.1
-> * MavsExpandYourClan: v1.0.6.4
-> * SmallTalk: v3.8.2.0
-> * AliveScenes: v1.0.1.0
-> * CombatFriends: v25.1.2.1
-> * RandomBodies: e1.0.3.0
-> * NoBigSmiles: v1.1.1.0
-> * HoldCourt: v1.2.8.0
-> * LessMenusMoreImmersion: v1.0.0.0
-> * ArtemsNostalgicConversation: v1.0.3.0
-> * NoRelation: v1.1.0.0
-> * RandomEvents: v1.2.12.0
-> * Horses: v1.0.4.3
-> * LifeInCalradia_Housing: v0.6.5.2 -> Version found in their Discord :
-> https://discord.com/channels/945754299663777852/1274633214027104328/1330543569202712636
-> * Castles restored: v1.1.0.1
-> * Aragas.CastleTownWithHorse: v1.0.9.0
-> * ServeAsSoldier: v1.2.12.1 **-> Version found in Eagle Rising Discord :
-> https://discord.com/channels/715468512897925131/942301776978280468/1348049883487272960
-> * Fourberie: v1.2.12.0
-> * HideoutPlus: v1.2.4.0
-> * KillBanditsRaiseRelations: v2.1.3.0
-> * BanditBlackHole: v1.0.5.0
-> * BEO_BetterWorkshop: v0.0.1.0
-> * BannerFix: v3.2.1.0
-> * BannerEditor: v1.0.7.0
-> * DKMissingHairFix: v1.2.8.0
-> * HelmetHairColorXSLT: v2.0.2.0
-> * ImmersiveBattlefields: v3.3.0.0
-> * MordhauVoices: v1.1.2.0
-> * ReinforcementSystem: v2.3.0.0
-> * SurrenderTweaks: v1.8.0.0
-> * LT_Nemesis: v1.5.1.0
-> * PerfectFireArrows: v6.6.0.0
-> * RaiseYourBanner: v15.0.3.0
-> * RaiseYourTorch: v7.0.3.0
-> * BannerColorPersistence: v1.4.6.0
-> * RealisticWeather: v1.5.4.0
-> * WeatherIndicators: v1.0.0.0
-> * TroopSort: v1.2.12.0
-> * BalancedTournamentArmor: v1.1.8.0
-> * TournamentsXPanded: v4.1.17.0
-> * TimePass: v1.3.3.0
-> * SettlementMap: v1.0.1.0
-> * CinematicCombat: v1.3.0.1
-> * ArtemsLivelyAnimations: v1.2.3.0
-> * EasyWeaponPickup: v1.2.4.0
-> * PickItUp: v1.2.4.3
-> * UnblockableThrust: v1.1.2.0
-> * DefendYourself: v1.3.5.0
-> * PracticalHolsters: v1.2.7.0
-> * SaveCleaner: v1.1.2.2
-> * SaveCleanerAddons.BannerKings: v1.0.0.0
 
 # Mods tested but refused 
 - **Vanilla AI Sieges for RBM 1.0.4** : cause troops to be stuck on walls
