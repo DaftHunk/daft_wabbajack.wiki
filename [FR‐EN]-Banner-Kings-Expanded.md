@@ -12,12 +12,14 @@ This list was meant for French initially, but works without problem for English 
 - Education : trouvez et lisez des livres pendant les attentes pour gagner des points de compétence (si vous savez lire !), éduquez vos enfants etc
 - Innovation : certaines technologies doivent être recherchée à l'échelle de votre culture, certaines cultures vont donc évoluer différemment au cours de la partie
 - La phase de gestion de royaume devient enfin intéressante !
+
 ![](https://i.imgur.com/M7bC02M.png )
 
 ## Refonte du monde
 - Refonte du monde de Calradia pour plus de variété et de cohérence tout en respectant son lore.
 - Ajout d'îles peuplés et de déplacement naval
 - Extension du nord et du sud
+
 ![](https://i.imgur.com/d5k1qB8.png)
 
 ## Refonte des factions
@@ -25,6 +27,7 @@ This list was meant for French initially, but works without problem for English 
 - Modification des factions existantes pour un peu mieux les équilibrer
 - Nouvel éditeur de drapeau : fini les drapeaux avec un seul symbole, vous pouvez maintenant ajouter autant de couches que vous voulez et les modifier de façon beaucoup plus poussé
 - Refonte des drapeaux de factions pour beaucoup plus de variété
+
 ![](https://i.imgur.com/JIfQcNk.jpeg)
 
 ## Refonte des armées
@@ -32,6 +35,7 @@ This list was meant for French initially, but works without problem for English 
 - Elles utilisent maintenant les armes et armures ajoutées par les mods
 - Le recrutement et la structure des armées est maintenant moins verticale
 - Vous ne passerez plus votre temps à former des paysans et recruterez la plupart du temps directement des archers, soldats et cavaliers de bas niveau à la place.
+
 ![](https://i.imgur.com/U8nKWFN.png)
 
 ## Refonte du combat
@@ -43,6 +47,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Système de posture qui vous empêche de spammer les attaques et encourage les parades parfaites
 - De nouvelles animations pour rendre le combat plus dynamique
 - De nouveaux sons et ajouts immersifs pour rendre les batailles encore plus épiques, appuyez sur **v** pour crier comme dans Mordhau !
+
 ![](https://staticdelivery.nexusmods.com/mods/3174/images/5819/5819-1691671302-20040698.jpeg)
 
 ## Monde dynamique
@@ -52,6 +57,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - De nouvelles météos ont été ajoutées, attention aux tempêtes et au brouillard car elles influent sur la précision et sur le moral de vos troupes !
 - Des événements aléatoires pourront apparaître durant votre voyage
 - Les batailles peuvent maintenant être rejointes par les alliés et ennemis proches même en plein coeur de celles-ci, il est donc d'autant plus important maintenant de bien évaluer les forces environnantes avant le combat 
+
 ![](https://i.imgur.com/CZvDQ5R.png)
 
 ## PNJ plus crédible
@@ -61,6 +67,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Les nobles ont maintenant un système d'ambition : tuer leur époux et ils vous traqueront pour se venger, battez les à plusieurs reprise et ils deviendront votre rival etc
 - Les PNJs ne souriront plus de façon niaise quand ils vous apprécient
 - Les types de corps sont maintenant plus aléatoires
+
 ![](https://i.imgur.com/4BHbkW2.png)
 
 ## Refonte des villes, châteaux et villages
@@ -71,6 +78,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Cela oblige à devoir se déplacer dans les lieux physiquement sans passer constamment par le menu
 - Refonte des châteaux pour qu'ils soient plus intéressants avec l'ajout d'ateliers et de troupes
 - Les villages peuvent maintenant aussi être améliorés
+
 ![](https://i.imgur.com/8h9102C.png)
 
 ## Refonte de l'économie
@@ -80,12 +88,14 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Vous pouvez investir dans l'immobilier, les champs et de nombreux biens 
 - Vous pouvez acheter ou louer une ferme, une maison ou même un appartement en ville et le meubler comme bon vous semble
 - La forge est maintenant beaucoup plus intéressante et libre, il y a beaucoup moins de limitation
+
 ![](https://i.imgur.com/lVifi3B.jpeg)
 
 ## Refonte des tournois
 - Les tournois sont maintenant plus équilibrés et les récompenses plus diverses
 - Ajout et refonte de nombreuses arènes
 - Les armures sont maintenants fournies par le tournois pour que tout le monde ait le même tier 
+
 ![](https://staticdelivery.nexusmods.com/mods/3174/images/6137/6137-1704809726-1010253386.jpeg)
 
 ## Devenez soldat !
@@ -93,6 +103,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Vous commencerez au premier rang avec l'équipement de soldat de la faction et grimperez les rangs
 - A la fin de votre service vous pourrez partir avec votre uniforme et une bonne paye
 - C'est un très bon moyen de changer le début du jeu et d'avoir un départ progressif
+
 ![](https://i.imgur.com/px01or0.png)
 
 ## Refonte de la roublardise
@@ -103,6 +114,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Vous pouvez maintenant attaquer les caches de bandit de jour (avec un malus) et les faire en résolution automatique
 - Améliorez les relations avec les nobles en combattant avec eux ou en tuant les bandits locaux
 - Ajout de Héros bandits créant leur propre raid et armées
+
 ![](https://i.imgur.com/RwQWr6v.png)
 
 ## Créez votre propre modèle d'armée !
@@ -116,6 +128,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Elle sera recrutable par l'IA dans les villes que vous contrôlez
 - Vous pouvez à tout moment repasser sur les troupes classiques en cliquant sur **Switch troop**
 - Vous pouvez exporter et importer votre modèle à la taverne
+
 ![](https://i.imgur.com/ShFeDW5.png)
 
 ## Qualité de vie
@@ -128,6 +141,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Affichage d'une minicarte montrant votre position et celle de ce que vous consultez dans l'encyclopédie
 - Les succès sont activés malgré les mods
 - Deux mods désactivé par défaut sont disponibles si besoin de tricher ou de modifier les personnages (n'oubliez pas de les désactiver après utilisation pour éviter les soucis)
+
 ![](https://i.imgur.com/5nb4LNh.png)
 
 # Before starting, ensure a full clean uninstallation of the game :
