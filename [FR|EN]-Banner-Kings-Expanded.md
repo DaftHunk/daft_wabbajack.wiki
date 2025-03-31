@@ -1,1 +1,0 @@
-https://github.com/DaftHunk/daft_wabbajack/wiki/%5BFR%E2%80%90EN%5D-Banner-Kings-Expanded
