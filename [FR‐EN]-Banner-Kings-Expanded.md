@@ -163,12 +163,12 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - Run the game with **Bannerlord.BLSE.LauncherEx**
 - In the Launcher go to **Mods** and import the load order :
 
-https://tinyurl.com/2k6yxnzf
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
 
 # Configs to import in MCM
 Ingame go to Options -> Mod Options -> + button -> Import parameters
 
-https://tinyurl.com/3tdnsk4w
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
 
 # RBM options
 - **Troop Overhaul** : disabled
