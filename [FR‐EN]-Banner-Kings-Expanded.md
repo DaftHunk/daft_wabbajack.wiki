@@ -187,6 +187,8 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 - **BKCE** some troops needs to have another armors to fully remove OTA. Some troops don't also have the right types. New companions don't have dialogs yet
 - **PocColor** shield doesn't shows flag in trade menu
 - **ReinforcementSystem** during battle, FPS drops to 15 when reinforcements are coming
+- **Life In Calradia Housing** : some tavern's door can be a bit misplaced, smach action button in first person to use them
+- **Horses** : don't use them in My Little Warband or Serve as Soldier or you will crash !
 
 # Mods tested but refused 
 - **Vanilla AI Sieges for RBM 1.0.4** : cause troops to be stuck on walls
