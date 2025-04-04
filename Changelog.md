@@ -1,7 +1,7 @@
 # Update 1.0.2
 ## Added :
 - **Bannerlord Trainer Plus (Formerly Campaign Helper) v2.3.34**
-- **Settlement Icons - Redesign v1.1.0.0**
+- **Settlement Icons - Redesign v1.1.0.0** + custom BKCE patch
 - **BKRepublicPatch v1.0.0.0**
 ## Changed :
 - **[DFT] POC BKCE - Config** : fixed random mercenary banners and changed a lot of banners for more kingdom consistency
