@@ -13,7 +13,7 @@
 ## Know bugs :
 - **Life In Calradia Housing** : some tavern's door can be a bit misplaced, smach action button in first person to use them
 - **Horses** : don't use them in My Little Warband or Serve as Soldier or you will crash !
-
+## Notes :
 If you update, remember to import the new versions of :
 - [FR-EN] Banner Kings Expanded - Modlist.bmlist 
 https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
