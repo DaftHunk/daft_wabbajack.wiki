@@ -1,0 +1,23 @@
+# Update 1.0.2
+## Added :
+- **Bannerlord Trainer Plus (Formerly Campaign Helper) v2.3.34**
+- **Settlement Icons - Redesign v1.1.0.0**
+- **BKRepublicPatch v1.0.0.0**
+## Changed :
+- **[DFT] POC BKCE - Config** : fixed random mercenary banners and changed a lot of banners for more kingdom consistency
+- **[DFT] Troop Sorting - Config** : tweaked sorting a bit
+- **ServeAsSoldier** : updated to beta 5, fixed a crash occuring if the mission ended while a character was giving formation instructions to the player, fixed a crash if a character died while attempting to issue a war cry
+## Removed :
+- **Weather Indicator: v1.0.0.0** : cause BK's faith indicator to be hidden
+- **SmartRBMpatch** : some values are broken
+## Know bugs :
+- **Life In Calradia Housing** : some tavern's door can be a bit misplaced, smach action button in first person to use them
+- **Horses** : don't use them in My Little Warband or Serve as Soldier or you will crash !
+
+If you update, remember to import the new versions of :
+- [FR-EN] Banner Kings Expanded - Modlist.bmlist 
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- [FR-EN] Banner Kings Expanded - MCM Settings.zip 
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
+
+/!\ This new version should work with existing saves but settlements colors and banners will be a bit wrong.
