@@ -1,3 +1,8 @@
+# Update 1.0.3
+## Notes :
+- Small update to make most banners and colors changes working on existing saves
+- **[DFT] POC BKCE - Config** : changed some banners
+
 # Update 1.0.2
 ## Added :
 - **Bannerlord Trainer Plus (Formerly Campaign Helper) v2.3.34**
