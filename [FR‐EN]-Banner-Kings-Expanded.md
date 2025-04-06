@@ -20,7 +20,7 @@ This list was meant for French initially, but works without problem for English 
 - Ajout d'îles peuplés et de déplacement naval
 - Extension du nord et du sud
 
-![](https://i.imgur.com/d5k1qB8.png)
+![Refonte du monde](https://github.com/user-attachments/assets/7ad293f5-acc4-404d-8a69-d8bcfce3f689)
 
 ## Refonte des factions
 - Ajout d'une dizaine de nouvelles factions réparties sur le continent étendu venant des anciens jeux et du lore.
@@ -28,7 +28,7 @@ This list was meant for French initially, but works without problem for English 
 - Nouvel éditeur de drapeau : fini les drapeaux avec un seul symbole, vous pouvez maintenant ajouter autant de couches que vous voulez et les modifier de façon beaucoup plus poussé
 - Refonte des drapeaux de factions pour beaucoup plus de variété
 
-![Sans titre](https://github.com/user-attachments/assets/4f387479-5785-47cb-b8c8-64a84a356b0f)
+![Refonte des factions](https://github.com/user-attachments/assets/3ca850e2-cdb9-4dcd-a924-6653181eb3e0)
 
 ## Refonte des armées
 - Les armées sont refaites pour être plus variées et équilibrée
