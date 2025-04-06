@@ -1,4 +1,4 @@
-# Update 1.0.3
+# Update 1.0.4
 ## Notes :
 - Small update to fix grey banners on new game
 - **[DFT] POC BKCE - Config** : changed some data heavy banners 
