@@ -203,3 +203,5 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 - **Improved NPC Attribute Distribution: v1.0.0.0** : redundant
 - **Save Battle Formation v1.8.4** : doesn't seems to work well
 - **Useful companions v0.5.4** : cause crashes during caravan formation
+- **Weather Indicator: v1.0.0.0** : cause BK's faith indicator to be hidden
+- **SmartRBMpatch** : some values are broken
