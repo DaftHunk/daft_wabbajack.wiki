@@ -1,3 +1,21 @@
+# Update 1.0.5
+## Added :
+- **[DFT] Pick It up-Agent Optimization - Config v1.2.4.3** : added config to fix darts, thanks @Kaleb
+- **[DFT] Banner Kings Cultures Expanded - Noms FR originaux** : (Optionnal, FR only) activez pour remettre les noms de royaume et de culture vanilla
+- **Visible Smithing Stamina While Waiting**
+## Update :
+- **Serve as Soldier v1.2.12.2beta.6** : fixed a crash
+- **Immersive Battlefields v3.3.1** : fix some edge crashes
+- **[DFT] BKCE - Settlement Icons Patch v0.0.2** : map name's color are now lighter to be better readable
+- **Character Reload Fix for e(1.7.X - 1.9.0) v(1.0.X-1.2.12)** : fixes
+## Notes : 
+If you update, remember to import the new versions of :
+
+- [FR-EN] Banner Kings Expanded - Modlist.bmlist 
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- [FR-EN] Banner Kings Expanded - MCM Settings.zip 
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
+
 # Update 1.0.4
 ## Notes :
 - Small update to fix grey banners on new game
