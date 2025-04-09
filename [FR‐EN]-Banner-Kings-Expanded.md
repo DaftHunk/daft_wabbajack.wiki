@@ -194,7 +194,7 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 - **ReinforcementSystem** during battle, FPS drops to 15 when reinforcements are coming
 - **Life In Calradia Housing** : some tavern's door can be a bit misplaced, smach action button in first person to use them
 - **Horses** : don't use them in My Little Warband or Serve as Soldier or you will crash !
-- **Banner Color Persistence (now with BannerPaste)** : if you have grey banners when starting a new game, disable **[DFT] Banner Color Persistence (now with BannerPaste) - Config** in MO2, start your new game, save and enable again **[DFT] Banner Color Persistence (now with BannerPaste) - Config**
+- **Banner Color Persistence (now with BannerPaste)** : if you have grey banners when starting a new game, disable **[DFT] Banner Color Persistence (now with BannerPaste) - Config** in MO2, start your new game, save then enable it again
 
 # Mods tested but refused 
 - **Vanilla AI Sieges for RBM 1.0.4** : cause troops to be stuck on walls
