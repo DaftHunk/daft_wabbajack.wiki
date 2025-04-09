@@ -155,7 +155,7 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 
 # Installation
 - Download and install **Wabbajack** https://www.wabbajack.org/
-- It is advised to have a premium account in Nexus Mods overwise your download will be capped and you will have to click on every download
+- It is advised to have a premium account in Nexus Mods overwise your download speed will be capped and you will have to click on every mod
 - Click on **Browse lists**
 - Check **Non-featured** and select **Mount & Blade II: Bannelord** in the dropdown menu
 - Click on [FR‐EN] Banner Kings Expanded and on **Download & Install**
