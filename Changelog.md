@@ -21,7 +21,6 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 # Update 1.0.5
 ## Added :
 - **[DFT] Pick It up-Agent Optimization - Config v1.2.4.3** : added config to fix darts, thanks @Kaleb
-- **[DFT] Banner Kings Cultures Expanded - Noms FR originaux** : (Optionnal, FR only) activez pour remettre les noms de royaume et de culture vanilla
 - **Visible Smithing Stamina While Waiting**
 ## Update :
 - **Serve as Soldier v1.2.12.2beta.6** : fixed a crash
