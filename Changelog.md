@@ -1,3 +1,23 @@
+# Update 1.0.6
+## Added :
+- **[DFT] Random Events - Config v1.2.12** : disabled buggy "Bandit Ambush"
+- **Butter Equipped v2.0.0.0**
+- **Optional mods** : added back optional mods disabled by default
+- **[DFT] Banner Kings Cultures Expanded - Noms FR originaux** : (Optionnal, FR only) activez pour remettre les noms de royaume et de culture vanilla
+## Updated :
+- **[FR-EN] Banner Kings Expanded - MCM Settings** : Added back original title in BK
+## Removed :
+- **Reinforcement System v2.3** : cause crashes as reinforcement can overflow troop cap and make frame drops when reinforcement come (left disabled in MO2 in case you still want to use it)
+=> You can use 1000 troops cap without problem with this mod disabled
+## Notes : 
+If you update, remember to import the new versions of :
+
+- [FR-EN] Banner Kings Expanded - Modlist.bmlist 
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- [FR-EN] Banner Kings Expanded - MCM Settings.zip 
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
+
+
 # Update 1.0.5
 ## Added :
 - **[DFT] Pick It up-Agent Optimization - Config v1.2.4.3** : added config to fix darts, thanks @Kaleb
