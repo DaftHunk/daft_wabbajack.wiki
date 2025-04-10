@@ -169,6 +169,8 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 - In the Launcher go to **Mods** and import the load order :
 
 https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- Launcher will close upon completion
+- Launch it again and click on play to start the game (ensure Steam is launched)
 
 # Configs to import in MCM
 Ingame go to Options -> Mod Options -> + button -> Import parameters
