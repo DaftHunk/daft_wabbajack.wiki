@@ -163,7 +163,9 @@ Grâce à de nombreux mods, le combat est beaucoup plus immersif et dynamique
 ![](https://github.com/user-attachments/assets/e6943dad-745c-470f-8dc4-06340e51f077)
 - Click on **Show Missing Archives** and download them manually (they are not on Nexus so I cannot make direct links for those)
 - Move them in the download folder
-- When it's done open the folder and run **ModOrganizer.exe**
+- When it's done open the folder and right click on **ModOrganizer.exe**
+- In **Property** -> **Compatibility** -> Check **Start as Administrator** -> Click Ok
+- Then launch **ModOrganizer.exe**
 - You can create a shortcut with the top left button to launch the game easily
 - Run the game with **Bannerlord.BLSE.LauncherEx**
 - In the Launcher go to **Mods** and import the load order :
