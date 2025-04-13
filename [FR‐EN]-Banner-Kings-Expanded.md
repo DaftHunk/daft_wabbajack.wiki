@@ -184,20 +184,17 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 
 # Recommended options
 - **Motion Blur** and **DOF** : bad for performance
-- **Battle size** : 800 max, as 1000 can lead to crash with OSA armors
 - **Allied troop banners opacity** : 0.00
 - **Ragdolls number** : 10 -> performance improvement
 - **Corpse number** : very high (250) max
 - **Shader Quality** : Medium
 
 # Known bugs
-- **BKCE** some troops needs to have another armors to fully remove OTA. Some troops don't also have the right types. New companions don't have dialogs yet
-- **PocColor** shield doesn't shows flag in trade menu
-- **ReinforcementSystem** during battle, FPS drops to 15 when reinforcements are coming
+- **BKCE** : new companions don't have dialogs yet
+- **PocColor** : shield doesn't shows flag in trade menu
 - **Life In Calradia Housing** : some tavern's door can be a bit misplaced, smach action button in first person to use them (seems to be in the bottom right)
 - **Horses** : don't use them in **My Little Warband** or **Serve as Soldier** or you will crash !
 - **Banner Color Persistence (now with BannerPaste)** : if you have grey banners when starting a new game, disable **[DFT] Banner Color Persistence (now with BannerPaste) - Config** : in MO2, start your new game, save, then enable it again
-- **Random Events** : "ambushed by bandits" event can lead to crash
 
 # Mods tested but refused 
 - **Vanilla AI Sieges for RBM 1.0.4** : cause troops to be stuck on walls
