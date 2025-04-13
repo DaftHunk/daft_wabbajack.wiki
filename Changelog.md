@@ -1,3 +1,23 @@
+# Update 1.0.7
+## Added :
+- **Alive Scenes v1.0.2**
+## Updated :
+- **Raise your Torch v7.0.4** 
+- **Perfect Fire Arrows v6.6.1**
+- **Immersive Battlefields v3.3.2**
+- **Knocked Down Heroes Influences Troops v1.1.2**
+- **BEO_BetterWorkshop v1.0.1**
+- **Raise your Banner v15.0.4**
+- **Bannerlord Trainer Plus (Formerly Campaign Helper) v2.3.37**
+## Notes : 
+If you update, remember to import the new versions of :
+
+- [FR-EN] Banner Kings Expanded - Modlist.bmlist 
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- [FR-EN] Banner Kings Expanded - MCM Settings.zip 
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
+
+
 # Update 1.0.6
 ## Added :
 - **[DFT] Random Events - Config v1.2.12** : disabled buggy "Bandit Ambush"
