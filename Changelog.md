@@ -1,3 +1,23 @@
+# Update 1.0.8
+## Updated :
+- **Alive Scenes v1.0.3.1**
+- **[DFT] Raise your Banner - Config** : trying to fix memory corruption
+- **[DFT] Random Events - Config** : disabled buggy merchant event
+- **Raise your Torch v7.0.3** rolled back version
+- **Perfect Fire Arrows v6.6.0** rolled back version
+- **Raise your Banner v15.0.3** rolled back version
+- **Immersive Battlefields v3.3.0** rolled back version
+## Known bugs :
+- **MorePrisonerInteractions-Reborn** : don't use **Reconsider Allegiance**, incompatibility with **POC Colors**
+## Notes : 
+If you update, remember to import the new versions of :
+
+- [FR-EN] Banner Kings Expanded - Modlist.bmlist 
+https://drive.google.com/file/d/1Fwv8QOnUEYG0wqfu2xtUt9rfvTHyebjg/view?usp=drive_link
+- [FR-EN] Banner Kings Expanded - MCM Settings.zip 
+https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive_link
+
+
 # Update 1.0.7
 ## Added :
 - **Alive Scenes v1.0.2**
