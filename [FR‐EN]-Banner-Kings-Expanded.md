@@ -198,6 +198,7 @@ https://drive.google.com/file/d/1U0rqNbANAWuPMnYESMY7CZk3KDL0XPox/view?usp=drive
 - **Horses** : don't use them in **My Little Warband** or **Serve as Soldier** or you will crash !
 - **Banner Color Persistence (now with BannerPaste)** : if you have grey banners when starting a new game, disable **[DFT] Banner Color Persistence (now with BannerPaste) - Config** : in MO2, start your new game, save, then enable it again
 - **MorePrisonerInteractions-Reborn** : don't use **Reconsider Allegiance**, incompatibility with **POC Colors**
+- **Small Talk** : brawl against crash the game
 
 # Mods tested but refused 
 - **Vanilla AI Sieges for RBM 1.0.4** : cause troops to be stuck on walls
